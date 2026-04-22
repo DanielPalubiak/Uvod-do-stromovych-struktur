@@ -5004,7 +5004,7 @@ vector<T> inorder(TreeNode<T>* root) {
         result.push_back(current->data);
 
         // Prejdi na pravý podstrom
-        current = urrent->right;
+        current = current->right;
     }
 
     return result;
